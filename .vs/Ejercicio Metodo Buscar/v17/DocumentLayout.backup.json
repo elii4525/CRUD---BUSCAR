@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DC710E6-762E-4958-9EA0-A76108080EDA}|Modelos\\Modelos.csproj|c:\\users\\perez\\onedrive\\desktop\\ejercicio metodo buscar\\modelos\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DC710E6-762E-4958-9EA0-A76108080EDA}|Modelos\\Modelos.csproj|solutionrelative:modelos\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DC710E6-762E-4958-9EA0-A76108080EDA}|Modelos\\Modelos.csproj|c:\\users\\perez\\onedrive\\desktop\\ejercicio metodo buscar\\modelos\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DC710E6-762E-4958-9EA0-A76108080EDA}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DC710E6-762E-4958-9EA0-A76108080EDA}|Modelos\\Modelos.csproj|c:\\users\\perez\\onedrive\\desktop\\ejercicio metodo buscar\\modelos\\entidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DC710E6-762E-4958-9EA0-A76108080EDA}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}|Vistas\\Vistas.csproj|c:\\users\\perez\\onedrive\\desktop\\ejercicio metodo buscar\\vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}|Vistas\\Vistas.csproj|solutionrelative:vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}|Vistas\\Vistas.csproj|c:\\users\\perez\\onedrive\\desktop\\ejercicio metodo buscar\\vistas\\formularios\\frmadministraciondeproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmadministraciondeproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}|Vistas\\Vistas.csproj|c:\\users\\perez\\onedrive\\desktop\\ejercicio metodo buscar\\vistas\\formularios\\frmadministraciondeproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmadministraciondeproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmAdministracionDeProductos.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Vistas\\Formularios\\frmAdministracionDeProductos.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmAdministracionDeProductos.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Vistas\\Formularios\\frmAdministracionDeProductos.cs",
+              "RelativeToolTip": "Vistas\\Formularios\\frmAdministracionDeProductos.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwEwAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T18:42:10.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmAdministracionDeProductos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Vistas\\Formularios\\frmAdministracionDeProductos.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmAdministracionDeProductos.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Vistas\\Formularios\\frmAdministracionDeProductos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Formularios\\frmAdministracionDeProductos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T17:54:41.142Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Vistas\\Program.cs",
+              "RelativeDocumentMoniker": "Vistas\\Program.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Vistas\\Program.cs",
+              "RelativeToolTip": "Vistas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T17:52:44.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Modelos\\Entidades\\Producto.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\Producto.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Modelos\\Entidades\\Producto.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\Producto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAEcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T17:51:02.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Modelos\\Entidades\\Categoria.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\Categoria.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Modelos\\Entidades\\Categoria.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\Categoria.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T17:50:44.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Modelos\\Conexion\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "Modelos\\Conexion\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Desktop\\Ejercicio Metodo Buscar\\Modelos\\Conexion\\ConexionDB.cs",
+              "RelativeToolTip": "Modelos\\Conexion\\ConexionDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T17:50:29.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

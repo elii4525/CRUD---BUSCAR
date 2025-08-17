@@ -1,0 +1,9 @@
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\bin\Debug\Modelos.dll
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\bin\Debug\Modelos.pdb
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\obj\Debug\Modelos.csproj.AssemblyReference.cache
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\obj\Debug\Modelos.csproj.CoreCompileInputs.cache
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\obj\Debug\Modelos.csproj.Up2Date
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\obj\Debug\Modelos.dll
+C:\Users\perez\OneDrive\Desktop\Ejercicio Metodo Buscar\Modelos\obj\Debug\Modelos.pdb

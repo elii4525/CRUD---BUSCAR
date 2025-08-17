@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modelos", "Modelos", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Vistas", "Vistas", "{8BA1C240-BE78-4DD2-A208-749A03DEC3F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelos", "Modelos\Modelos.csproj", "{8DC710E6-762E-4958-9EA0-A76108080EDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vistas", "Vistas\Vistas.csproj", "{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8DC710E6-762E-4958-9EA0-A76108080EDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DC710E6-762E-4958-9EA0-A76108080EDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DC710E6-762E-4958-9EA0-A76108080EDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DC710E6-762E-4958-9EA0-A76108080EDA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8DC710E6-762E-4958-9EA0-A76108080EDA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{38AC3E2C-01C3-4FE4-8F19-AF8AADAD7E04} = {8BA1C240-BE78-4DD2-A208-749A03DEC3F5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F55FBD8-C2E8-4FA1-A051-A46B16F5E0EB}
+	EndGlobalSection
+EndGlobal
